@@ -1,0 +1,4 @@
+# file: /Users/fredzh/Downloads/betta-eventbridge-test/eventbridge_ecs_scheduler/eventbridge_ecs_scheduler_stack.py
+# hypothesis_version: 6.148.7
+
+[256, 512, '/ecs/scheduled-task', 'DefaultVpc', 'DemoContainer', 'ENABLED', 'EcsCluster', 'EventBridgeLogGroup', 'LogTarget', 'RuleLogging', 'ScheduleRule', 'TaskDefinition', 'TaskLogGroup', 'TaskSecurityGroup', 'demo', 'ecs-scheduled-task', 'rate(1 minute)']
